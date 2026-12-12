@@ -1,6 +1,7 @@
-def main():
-    print("Hello from todo-fastapi!")
+from fastapi import FastAPI
 
+app = FastAPI()
 
-if __name__ == "__main__":
-    main()
+@app.get('/')
+def test():
+    return {'detail':'WORKING PROPERLY'}
